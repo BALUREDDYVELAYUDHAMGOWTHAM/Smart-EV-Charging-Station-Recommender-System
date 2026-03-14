@@ -1,0 +1,110 @@
+# =========================
+
+# Node Modules
+
+# =========================
+
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# =========================
+
+# Environment Variables
+
+# =========================
+
+.env
+server/.env
+client/.env
+
+# =========================
+
+# Build Folders
+
+# =========================
+
+build/
+dist/
+client/build/
+server/build/
+
+# =========================
+
+# Logs
+
+# =========================
+
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+
+# OS Files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# IDE / Editor
+
+# =========================
+
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# =========================
+
+# Runtime Files
+
+# =========================
+
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# =========================
+
+# Coverage
+
+# =========================
+
+coverage/
+
+# =========================
+
+# Temporary Files
+
+# =========================
+
+tmp/
+temp/
+
+# =========================
+
+# Database Files (if local)
+
+# =========================
+
+*.sqlite
+*.db
+
+# =========================
+
+# Misc
+
+# =========================
+
+*.local
+*.cache
